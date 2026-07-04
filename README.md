@@ -1,24 +1,18 @@
 # 🌦️ Weather App
 
-A responsive Weather App built using **HTML, CSS, Bootstrap, and JavaScript**. This application allows users to search for any city and view real-time weather information using the OpenWeather API.
+A responsive Weather App built using HTML, CSS, Bootstrap, and JavaScript. This application allows users to search for any city and view real-time weather information using the OpenWeather API.
 
 ---
 
 ## 🚀 Live Demo
 
-🔗 **Live Demo:** https://your-live-demo-link.com
+🔗 Live Demo:  https://lakshmipriyas-25.github.io/weather-app/
 
 ---
 
 ## 📸 Screenshot
 
 ![Weather App Screenshot](images/weather-app.png)
-
-> Replace the image above with your project screenshot.
->
-> Create an `images` folder inside your project and save the screenshot as:
->
-> `weather-app.png`
 
 ---
 
@@ -116,17 +110,17 @@ The application displays:
 ## 💻 Source Code
 
 ```bash
-git clone https://github.com/your-username/weather-app.git
+git clone https://github.com/LAKSHMIPRIYAS-25/weather-app.git
 ```
 
 Or visit the repository:
 
-https://github.com/your-username/weather-app
+https://github.com/LAKSHMIPRIYAS-25/weather-app.git
 
 ---
 
 ## 👩‍💻 Author
 
-**Lakshmi Priya S**
+Lakshmi Priya S
 
 Aspiring Python Full Stack Developer passionate about building responsive and user-friendly web applications using HTML, CSS, Bootstrap, JavaScript, and Python.
