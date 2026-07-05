@@ -10,7 +10,7 @@ const apiKey = "d741dbd53a091b957e87737de370cc7d";
 
 searchBtn.addEventListener("click", async () => {
 
-    const cityValue = cityName.value.trim();
+    const cityValue = city.value.trim();
 
     if (cityValue === "") {
         alert("Please enter a city name");
