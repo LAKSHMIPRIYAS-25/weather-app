@@ -10,6 +10,18 @@ A responsive Weather App built using HTML, CSS, Bootstrap, and JavaScript. This 
 
 ---
 
+## 💻 Source Code
+
+```bash
+git clone https://github.com/LAKSHMIPRIYAS-25/weather-app.git
+```
+
+Or visit the repository:
+
+https://github.com/LAKSHMIPRIYAS-25/weather-app.git
+
+---
+
 ## 📸 Screenshot
 
 ![Weather App Screenshot](images/weather-app.png)
@@ -57,7 +69,7 @@ A responsive Weather App built using HTML, CSS, Bootstrap, and JavaScript. This 
 ## 📂 Project Structure
 
 ```text
-Weather-App/
+Weather App/
 │── index.html
 │── style.css
 │── script.js
@@ -107,20 +119,11 @@ The application displays:
 
 ---
 
-## 💻 Source Code
-
-```bash
-git clone https://github.com/LAKSHMIPRIYAS-25/weather-app.git
-```
-
-Or visit the repository:
-
-https://github.com/LAKSHMIPRIYAS-25/weather-app.git
-
----
 
 ## 👩‍💻 Author
 
 Lakshmi Priya S
 
-Aspiring Python Full Stack Developer passionate about building responsive and user-friendly web applications using HTML, CSS, Bootstrap, JavaScript, and Python.
+Aspiring Python Full Stack Developer passionate about building responsive and user-friendly web applications using HTML, CSS, Bootstrap and JavaScript .
+
+- GitHub: https://github.com/Lakshmipriyas-25
